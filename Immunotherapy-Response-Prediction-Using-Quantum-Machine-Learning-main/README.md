@@ -25,7 +25,7 @@ pip install -r requirements.txt
 ## Usage
 1. Clone the repository:
     ```bash
-    git clone https://github.com/abulkhair2122/Quantum-Machine-Learning-for-Immunotherapy-Response-Prediction.git
+    git clone https://github.com/raisa-10/Immunotherapy-Response-Prediction-Using-Quantum-Machine-Learning/tree/main/Immunotherapy-Response-Prediction-Using-Quantum-Machine-Learning-main
     ```
 2. Navigate to the project directory:
     ```bash
